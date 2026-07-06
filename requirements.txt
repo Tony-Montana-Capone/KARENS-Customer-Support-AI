@@ -1,0 +1,336 @@
+altair==6.2.2
+anaconda-anon-usage @ file:///home/task_177490767889375/croot/anaconda-anon-usage_1774907925443/work
+anaconda-auth @ file:///Users/ec2-user/croot/anaconda-cloud-auth-split_1776812136268/work
+anaconda-cli-base @ file:///Users/ec2-user/croot/anaconda-cli-base_1775469286756/work
+annotated-types @ file:///opt/miniconda3/conda-bld/annotated-types_1761744949290/work
+anyio @ file:///Users/ec2-user/croot/anyio_1773134409226/work
+appnope @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_46iquy4y0r/croot/appnope_1750774774351/work
+archspec @ file:///home/task_175812491784513/conda-bld/archspec_1758124989039/work
+asttokens @ file:///Users/ec2-user/croot/asttokens_1773135854395/work
+attrs==26.1.0
+beautifulsoup4==4.15.0
+blinker==1.9.0
+boltons @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_97h34kncb9/croot/boltons_1751383736162/work
+brotlicffi @ file:///opt/miniconda3/conda-bld/brotlicffi_1764961161081/work
+cachetools==7.1.4
+certifi @ file:///Users/ec2-user/croot/certifi_1779370296289/work/certifi
+cffi==2.0.0
+charset-normalizer @ file:///opt/miniconda3/conda-bld/charset-normalizer_1761744840553/work
+click==8.4.2
+comm @ file:///opt/miniconda3/conda-bld/comm_1763119153598/work
+conda @ file:///Users/ec2-user/croot/conda_1777395577795/work/conda-src
+conda-anaconda-telemetry @ file:///croot/conda-anaconda-telemetry_1755883788794/work
+conda-anaconda-tos @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_ebkcs5yxh6/croot/conda-anaconda-tos_1755123330773/work
+conda-content-trust @ file:///Users/ec2-user/croot/conda-content-trust_1775266692779/work
+conda-libmamba-solver @ file:///home/task_177680598199370/croot/conda-libmamba-solver_1776806057595/work/src
+conda-package-handling @ file:///opt/miniconda3/conda-bld/conda-package-handling_1762366402479/work
+conda_package_streaming @ file:///opt/miniconda3/conda-bld/conda-package-streaming_1762361629849/work
+contourpy @ file:///opt/miniconda3/conda-bld/contourpy_1763643920891/work
+cryptography @ file:///opt/miniconda3/conda-bld/cryptography-split_1760092604751/work
+curl_cffi==0.15.0
+cycler @ file:///Users/ec2-user/croot/cycler_1766067932237/work
+debugpy @ file:///opt/miniconda3/conda-bld/debugpy_1762421637290/work
+decorator @ file:///opt/miniconda3/conda-bld/decorator_1757341238163/work
+distro @ file:///Users/builder/cbouss/perseverance-python-buildout/croot/distro_1728591855492/work
+duckduckgo_search==8.1.1
+executing @ file:///opt/miniconda3/conda-bld/executing_1757061235986/work
+fastjsonschema==2.21.2
+filelock==3.29.5
+flatbuffers==25.12.19
+fonttools @ file:///Users/ec2-user/croot/fonttools_1781075855390/work
+frozendict @ file:///opt/miniconda3/conda-bld/frozendict_1761750665916/work
+fsspec==2026.6.0
+gitdb==4.0.12
+GitPython==3.1.50
+h11 @ file:///opt/miniconda3/conda-bld/h11_1761931258823/work
+hf-xet==1.5.1
+httpcore @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_941yf7p5zt/croot/httpcore_1748526061031/work
+httptools==0.8.0
+httpx @ file:///opt/miniconda3/conda-bld/httpx_1760447187686/work
+huggingface_hub==1.22.0
+idna @ file:///opt/miniconda3/conda-bld/idna_1761912005426/work
+ipykernel @ file:///Users/ec2-user/croot/ipykernel_1772612349714/work
+ipython @ file:///Users/ec2-user/croot/ipython_1780349162388/work
+ipython_pygments_lexers @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_25fteymumy/croot/ipython_pygments_lexers_1744753256449/work
+itsdangerous==2.2.0
+jaraco.classes @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_97dr4u6nc1/croot/jaraco.classes_1755516335437/work
+jaraco.context @ file:///Users/ec2-user/croot/jaraco.context_1769477835473/work
+jaraco.functools @ file:///Users/ec2-user/croot/jaraco.functools_1768389367886/work
+jedi @ file:///Users/ec2-user/croot/jedi_1778681758030/work
+Jinja2==3.1.6
+jiter==0.16.0
+joblib @ file:///Users/ec2-user/croot/joblib_1767868079254/work
+jsonpatch @ file:///Users/builder/cbouss/perseverance-python-buildout/croot/jsonpatch_1728594556110/work
+jsonpointer @ file:///Users/ec2-user/croot/jsonpointer_1774432881987/work
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+jupyter_client @ file:///Users/ec2-user/croot/jupyter_client_1781183280139/work
+jupyter_core @ file:///opt/miniconda3/conda-bld/jupyter_core_1764588283979/work
+keyring @ file:///opt/miniconda3/conda-bld/keyring_1763637309871/work
+kiwisolver @ file:///opt/miniconda3/conda-bld/kiwisolver_1764159432715/work
+libmambapy @ file:///Users/ec2-user/croot/mamba-split_1776700371790/work/libmambapy
+lxml==6.1.1
+markdown-it-py @ file:///Users/ec2-user/croot/markdown-it-py_1767001648374/work
+MarkupSafe==3.0.3
+matplotlib==3.10.9
+matplotlib-inline @ file:///opt/miniconda3/conda-bld/matplotlib-inline_1762779171616/work
+mdurl @ file:///opt/miniconda3/conda-bld/mdurl_1758552175942/work
+menuinst @ file:///opt/miniconda3/conda-bld/menuinst_1765382369523/work
+more-itertools @ file:///Users/ec2-user/croot/more-itertools_1775819407142/work
+mpmath==1.3.0
+msgpack @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_0d73gp34a_/croot/msgpack-python_1750958625811/work
+multitasking==0.0.13
+narwhals==2.23.0
+nbformat==5.10.4
+nest_asyncio @ file:///Users/builder/cbouss/perseverance-python-buildout/croot/nest-asyncio_1728588080290/work
+networkx==3.6.1
+numpy @ file:///Users/ec2-user/croot/numpy_and_numpy_base_1780345796419/work/dist/numpy-2.4.6-cp313-cp313-macosx_12_0_arm64.whl#sha256=6e301d141d689fc45041d9b9192b929d2bf9c5b2ad5b4f2fe20c0ec818e5c71e
+ollama==0.6.2
+onnxruntime==1.27.0
+openai==2.44.0
+packaging==26.0
+pandas @ file:///Users/ec2-user/croot/pandas_1780071656638/work
+parso @ file:///Users/ec2-user/croot/parso_1778674012663/work
+peewee==4.1.0
+pexpect @ file:///opt/miniconda3/conda-bld/pexpect_1762535936187/work
+pillow @ file:///Users/ec2-user/croot/pillow_1780988594722/work
+pkce @ file:///Users/builder/cbouss/perseverance-python-buildout/croot/pkce_1728592680499/work
+platformdirs @ file:///Users/ec2-user/croot/platformdirs_1773652975203/work
+pluggy @ file:///Users/ec2-user/croot/pluggy_1776972807492/work
+primp==1.3.1
+prompt_toolkit @ file:///opt/miniconda3/conda-bld/prompt-toolkit_1761744878191/work
+protobuf==7.35.1
+psutil @ file:///opt/miniconda3/conda-bld/psutil_1761896323233/work
+ptyprocess @ file:///opt/miniconda3/conda-bld/ptyprocess_1762424170819/work/dist/ptyprocess-0.7.0-py2.py3-none-any.whl#sha256=3470be7f810474c8a2ecfcd6e02acc6aea8483ab595417fa4e336362a349933e
+pure_eval @ file:///opt/miniconda3/conda-bld/pure_eval_1757067068750/work
+pyarrow==24.0.0
+pycosat @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_61k1o_oje7/croot/pycosat_1736868429741/work
+pycparser @ file:///Users/ec2-user/croot/pycparser_1774959671227/work
+pydantic @ file:///Users/ec2-user/croot/pydantic_1776761740204/work
+pydantic-settings @ file:///opt/miniconda3/conda-bld/pydantic-settings_1764165151428/work
+pydantic_core @ file:///Users/ec2-user/croot/pydantic-core_1776694923904/work
+pydeck==0.9.3
+Pygments @ file:///Users/ec2-user/croot/pygments_1775127038696/work
+pyjokes==0.8.3
+PyJWT @ file:///Users/ec2-user/croot/pyjwt_1773773803096/work
+pyobjc==12.2
+pyobjc-core==12.2
+pyobjc-framework-Accessibility==12.2
+pyobjc-framework-Accounts==12.2
+pyobjc-framework-AddressBook==12.2
+pyobjc-framework-AdServices==12.2
+pyobjc-framework-AdSupport==12.2
+pyobjc-framework-AppleScriptKit==12.2
+pyobjc-framework-AppleScriptObjC==12.2
+pyobjc-framework-ApplicationServices==12.2
+pyobjc-framework-AppTrackingTransparency==12.2
+pyobjc-framework-ARKit==12.2
+pyobjc-framework-AudioVideoBridging==12.2
+pyobjc-framework-AuthenticationServices==12.2
+pyobjc-framework-AutomaticAssessmentConfiguration==12.2
+pyobjc-framework-Automator==12.2
+pyobjc-framework-AVFoundation==12.2
+pyobjc-framework-AVKit==12.2
+pyobjc-framework-AVRouting==12.2
+pyobjc-framework-BackgroundAssets==12.2
+pyobjc-framework-BrowserEngineKit==12.2
+pyobjc-framework-BusinessChat==12.2
+pyobjc-framework-CalendarStore==12.2
+pyobjc-framework-CallKit==12.2
+pyobjc-framework-Carbon==12.2
+pyobjc-framework-CFNetwork==12.2
+pyobjc-framework-Cinematic==12.2
+pyobjc-framework-ClassKit==12.2
+pyobjc-framework-CloudKit==12.2
+pyobjc-framework-Cocoa==12.2
+pyobjc-framework-Collaboration==12.2
+pyobjc-framework-ColorSync==12.2
+pyobjc-framework-CompositorServices==12.2
+pyobjc-framework-Contacts==12.2
+pyobjc-framework-ContactsUI==12.2
+pyobjc-framework-CoreAudio==12.2
+pyobjc-framework-CoreAudioKit==12.2
+pyobjc-framework-CoreBluetooth==12.2
+pyobjc-framework-CoreData==12.2
+pyobjc-framework-CoreHaptics==12.2
+pyobjc-framework-CoreLocation==12.2
+pyobjc-framework-CoreMedia==12.2
+pyobjc-framework-CoreMediaIO==12.2
+pyobjc-framework-CoreMIDI==12.2
+pyobjc-framework-CoreML==12.2
+pyobjc-framework-CoreMotion==12.2
+pyobjc-framework-CoreServices==12.2
+pyobjc-framework-CoreSpotlight==12.2
+pyobjc-framework-CoreText==12.2
+pyobjc-framework-CoreWLAN==12.2
+pyobjc-framework-CryptoTokenKit==12.2
+pyobjc-framework-DataDetection==12.2
+pyobjc-framework-DeviceCheck==12.2
+pyobjc-framework-DeviceDiscoveryExtension==12.2
+pyobjc-framework-DictionaryServices==12.2
+pyobjc-framework-DiscRecording==12.2
+pyobjc-framework-DiscRecordingUI==12.2
+pyobjc-framework-DiskArbitration==12.2
+pyobjc-framework-DVDPlayback==12.2
+pyobjc-framework-EventKit==12.2
+pyobjc-framework-ExceptionHandling==12.2
+pyobjc-framework-ExecutionPolicy==12.2
+pyobjc-framework-ExtensionKit==12.2
+pyobjc-framework-ExternalAccessory==12.2
+pyobjc-framework-FileProvider==12.2
+pyobjc-framework-FileProviderUI==12.2
+pyobjc-framework-FinderSync==12.2
+pyobjc-framework-FSEvents==12.2
+pyobjc-framework-FSKit==12.2
+pyobjc-framework-GameCenter==12.2
+pyobjc-framework-GameController==12.2
+pyobjc-framework-GameKit==12.2
+pyobjc-framework-GameplayKit==12.2
+pyobjc-framework-GameSave==12.2
+pyobjc-framework-HealthKit==12.2
+pyobjc-framework-ImageCaptureCore==12.2
+pyobjc-framework-InputMethodKit==12.2
+pyobjc-framework-InstallerPlugins==12.2
+pyobjc-framework-InstantMessage==12.2
+pyobjc-framework-Intents==12.2
+pyobjc-framework-IntentsUI==12.2
+pyobjc-framework-IOBluetooth==12.2
+pyobjc-framework-IOBluetoothUI==12.2
+pyobjc-framework-IOSurface==12.2
+pyobjc-framework-iTunesLibrary==12.2
+pyobjc-framework-KernelManagement==12.2
+pyobjc-framework-LatentSemanticMapping==12.2
+pyobjc-framework-LaunchServices==12.2
+pyobjc-framework-libdispatch==12.2
+pyobjc-framework-libxpc==12.2
+pyobjc-framework-LinkPresentation==12.2
+pyobjc-framework-LocalAuthentication==12.2
+pyobjc-framework-LocalAuthenticationEmbeddedUI==12.2
+pyobjc-framework-MailKit==12.2
+pyobjc-framework-MapKit==12.2
+pyobjc-framework-MediaAccessibility==12.2
+pyobjc-framework-MediaExtension==12.2
+pyobjc-framework-MediaLibrary==12.2
+pyobjc-framework-MediaPlayer==12.2
+pyobjc-framework-MediaToolbox==12.2
+pyobjc-framework-Metal==12.2
+pyobjc-framework-MetalFX==12.2
+pyobjc-framework-MetalKit==12.2
+pyobjc-framework-MetalPerformanceShaders==12.2
+pyobjc-framework-MetalPerformanceShadersGraph==12.2
+pyobjc-framework-MetricKit==12.2
+pyobjc-framework-MLCompute==12.2
+pyobjc-framework-ModelIO==12.2
+pyobjc-framework-MultipeerConnectivity==12.2
+pyobjc-framework-NaturalLanguage==12.2
+pyobjc-framework-NetFS==12.2
+pyobjc-framework-Network==12.2
+pyobjc-framework-NetworkExtension==12.2
+pyobjc-framework-NotificationCenter==12.2
+pyobjc-framework-OpenDirectory==12.2
+pyobjc-framework-OSAKit==12.2
+pyobjc-framework-OSLog==12.2
+pyobjc-framework-PassKit==12.2
+pyobjc-framework-PencilKit==12.2
+pyobjc-framework-PHASE==12.2
+pyobjc-framework-Photos==12.2
+pyobjc-framework-PhotosUI==12.2
+pyobjc-framework-PreferencePanes==12.2
+pyobjc-framework-PushKit==12.2
+pyobjc-framework-Quartz==12.2
+pyobjc-framework-QuickLookThumbnailing==12.2
+pyobjc-framework-ReplayKit==12.2
+pyobjc-framework-SafariServices==12.2
+pyobjc-framework-SafetyKit==12.2
+pyobjc-framework-SceneKit==12.2
+pyobjc-framework-ScreenCaptureKit==12.2
+pyobjc-framework-ScreenSaver==12.2
+pyobjc-framework-ScreenTime==12.2
+pyobjc-framework-ScriptingBridge==12.2
+pyobjc-framework-SearchKit==12.2
+pyobjc-framework-Security==12.2
+pyobjc-framework-SecurityFoundation==12.2
+pyobjc-framework-SecurityInterface==12.2
+pyobjc-framework-SecurityUI==12.2
+pyobjc-framework-SensitiveContentAnalysis==12.2
+pyobjc-framework-ServiceManagement==12.2
+pyobjc-framework-SharedWithYou==12.2
+pyobjc-framework-SharedWithYouCore==12.2
+pyobjc-framework-ShazamKit==12.2
+pyobjc-framework-Social==12.2
+pyobjc-framework-SoundAnalysis==12.2
+pyobjc-framework-Speech==12.2
+pyobjc-framework-SpriteKit==12.2
+pyobjc-framework-StoreKit==12.2
+pyobjc-framework-Symbols==12.2
+pyobjc-framework-SyncServices==12.2
+pyobjc-framework-SystemConfiguration==12.2
+pyobjc-framework-SystemExtensions==12.2
+pyobjc-framework-ThreadNetwork==12.2
+pyobjc-framework-UniformTypeIdentifiers==12.2
+pyobjc-framework-UserNotifications==12.2
+pyobjc-framework-UserNotificationsUI==12.2
+pyobjc-framework-VideoSubscriberAccount==12.2
+pyobjc-framework-VideoToolbox==12.2
+pyobjc-framework-Virtualization==12.2
+pyobjc-framework-Vision==12.2
+pyobjc-framework-WebKit==12.2
+pyparsing @ file:///opt/miniconda3/conda-bld/pyparsing_1763973789929/work
+PySocks @ file:///opt/miniconda3/conda-bld/pysocks_1761753010927/work
+python-dateutil @ file:///Users/builder/cbouss/perseverance-python-buildout/croot/python-dateutil_1728585579455/work
+python-dotenv @ file:///Users/ec2-user/croot/python-dotenv_1768559692832/work
+python-multipart==0.0.32
+pyttsx3==2.99
+pytz==2026.2
+PyYAML==6.0.3
+pyzmq @ file:///opt/miniconda3/conda-bld/pyzmq_1762375585960/work
+readchar @ file:///opt/miniconda3/conda-bld/readchar_1760613300945/work
+referencing==0.37.0
+regex==2026.6.28
+requests @ file:///Users/ec2-user/croot/requests_1775066190620/work
+rich @ file:///opt/miniconda3/conda-bld/rich_1760375480293/work
+rpds-py==2026.6.3
+ruamel.yaml @ file:///opt/miniconda3/conda-bld/ruamel.yaml_1762535951282/work
+ruamel.yaml.clib @ file:///opt/miniconda3/conda-bld/ruamel.yaml.clib_1762530070208/work
+safetensors==0.8.0
+scikit-learn @ file:///Users/ec2-user/croot/scikit-learn_1779290063227/work
+scipy @ file:///Users/ec2-user/croot/scipy_1776277851593/work/dist/scipy-1.17.1-cp313-cp313-macosx_12_0_arm64.whl#sha256=15c22e59c326770453fab758fce822036462c184a0c271800224becbf0889a7f
+seaborn @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_74n8m1zz4r/croot/seaborn_1749110344248/work
+semver @ file:///opt/miniconda3/conda-bld/semver_1761903026306/work
+sentence-transformers==5.6.0
+setuptools==81.0.0
+shellingham @ file:///opt/miniconda3/conda-bld/shellingham_1761912204150/work
+sherpa-onnx-core==1.13.3
+sherpa_onnx==1.13.3
+six @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_03myqm7p6o/croot/six_1744271511946/work
+smmap==5.0.3
+sniffio==1.3.1
+soundfile==0.14.0
+soupsieve==2.8.4
+stack_data @ file:///opt/miniconda3/conda-bld/stack_data_1757067040463/work
+starlette==1.3.1
+streamlit==1.58.0
+sympy==1.14.0
+tenacity==9.1.4
+threadpoolctl @ file:///opt/miniconda3/conda-bld/threadpoolctl_1764361580435/work
+tokenizers==0.22.2
+toml==0.10.2
+tomli @ file:///Users/ec2-user/croot/tomli_1768297433071/work
+tomlkit @ file:///opt/miniconda3/conda-bld/tomlkit_1762896638273/work
+torch==2.12.1
+tornado @ file:///Users/ec2-user/croot/tornado_1774303633236/work
+tqdm @ file:///Users/ec2-user/croot/tqdm_1771398699921/work
+traitlets @ file:///Users/ec2-user/croot/traitlets_1778743200843/work
+transformers==5.13.0
+truststore @ file:///opt/miniconda3/conda-bld/truststore_1762520923820/work
+typer==0.20.0
+typer-slim==0.20.0
+typing-inspection @ file:///opt/miniconda3/conda-bld/typing-inspection_1760614169744/work
+typing_extensions @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_dffmcwqo6o/croot/typing_extensions_1756281471323/work
+urllib3 @ file:///Users/ec2-user/croot/urllib3_1767810404629/work
+uvicorn==0.50.0
+wcwidth @ file:///Users/ec2-user/croot/wcwidth_1767780816236/work
+websockets==16.0
+wheel==0.46.3
+yfinance==1.4.1
+zstandard @ file:///Users/ec2-user/croot/zstandard_1776960546998/work
